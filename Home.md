@@ -15,30 +15,33 @@ The Prosper calculation object is used to make calculations in any of the main m
 
 ### Properties
 
-* [prosperCalculation.calculationType](prosperCalculation#calculationType) - Choose the calculation type
-* [prosperCalculation.useRawVal](prosperCalculation#useRawVal) - Use raw values in getter/setter methods
-* [prosperCalculation.otherProperty](prosperCalculation#otherProperty) - another property
+* [.calculationType](prosperCalculation#calculationType) - Choose the calculation type
+* [.useRawVal](prosperCalculation#useRawVal) - Use raw values in getter/setter methods
+* [.otherProperty](prosperCalculation#otherProperty) - another property
 
 ### Basic Methods
 
-* [prosperCalculation.setVal](prosperCalculation#setVal) - set a value
-* [prosperCalculation.setVal](prosperCalculation#setVal) - make the calculation
-* [prosperCalculation.solution](prosperCalculation#solution) - get system calculation solution
-* [prosperCalculation.getRateVector](prosperCalculation#getRateVector) - get a Rate Vector
-* [prosperCalculation.getDepthVector](prosperCalculation#getDepthVector) - get a Depth Vector
+* [.setVal](prosperCalculation#setVal) - set a value
+* [.calculate](prosperCalculation#calculate) - make the calculation
+* [.solution](prosperCalculation#solution) - get system calculation solution
+* [.getRateVector](prosperCalculation#getRateVector) - get a Rate Vector
+* [.getDepthVector](prosperCalculation#getDepthVector) - get a Depth Vector
 
 ### Regression Methods
 
-* [prosperCalculation.find](prosperCalculation#find) - find the value of an input variable that sets an output variable equal to a value
-* [prosperCalculation.minimize](prosperCalculation#minimize) - minimize an output variable by changing an input variable
-* [prosperCalculation.maximize](prosperCalculation#maximize) - maximize an output variable by changing an input variable
-* [prosperCalculation.rateOfChange](prosperCalculation#rateOfChange) - calculate the rate of change of an output variable
-* [prosperCalculation.match](prosperCalculation#match) - match an output curve to a given set of points by changing an input variable
+* [.find](prosperCalculation#find) - find the value of an input variable that sets an output variable equal to a value
+* [.minimize](prosperCalculation#minimize) - minimize an output variable by changing an input variable
+* [.maximize](prosperCalculation#maximize) - maximize an output variable by changing an input variable
+* [.rateOfChange](prosperCalculation#rateOfChange) - calculate the rate of change of an output variable
+* [.match](prosperCalculation#match) - match an output curve to a given set of points by changing an input variable
 
 ## [Vectors](Vectors)
 
 All curves are, in fact, vectors. Simple Open Server provides helper methods to work with Vectors and use them in calculations.
 
-### Obtaining Vectors
-
-* [prosperCalculation.match](prosperCalculation#match) - match an output curve to a given set of points by changing an input variable
+* [vectorFromRange()](Vectors#vectorFromRange) - create a vector out of a range
+* [printVector()](Vectors#printVector) - print a vector into a worksheet
+* [Y()](Vectors#Y) - get the Y value for a given X value
+* [dYdX()](Vectors#dYdX) - get the derivative value for a given X value
+* [intersect()](Vectors#intersect) - find the intersection of two curves
+* [sqDiff()](Vectors#sqDiff) - find the mean square difference between a curve and a set of points
