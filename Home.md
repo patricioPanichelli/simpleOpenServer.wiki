@@ -14,7 +14,7 @@ The Prosper calculation object is used to make calculations in any of the main m
 ### Properties
 
 * [.calculationType](prosperCalculation#calculationType) - Choose the calculation type
-* [.useRawVal](prosperCalculation#useRawVal) - Use raw values in getter/setter methods
+* [.useRawValues](prosperCalculation#useRawValues) - Use raw values in getter/setter methods
 * [.otherProperty](prosperCalculation#otherProperty) - another property
 
 ### Basic Methods
