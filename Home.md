@@ -1,7 +1,5 @@
 > **Wiki**
 
-> [Wiki](Home) ▸ **API Reference**
-
 This is the Home for the Simple Open Server documentation.
 
 See one of:
