@@ -1,1 +1,1 @@
-> Wiki **prosperCalculation**
+> [Wiki](Home) ▸ **prosperCalculation**
