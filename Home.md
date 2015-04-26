@@ -39,9 +39,9 @@ The Prosper calculation object is used to make calculations in any of the main m
 
 All curves are, in fact, vectors. Simple Open Server provides helper methods to work with Vectors and use them in calculations.
 
-* [vectorFromRange()](Vectors#vectorFromRange) - create a vector out of a range
-* [printVector()](Vectors#printVector) - print a vector into a worksheet
-* [Y()](Vectors#Y) - get the Y value for a given X value
-* [dYdX()](Vectors#dYdX) - get the derivative value for a given X value
-* [intersect()](Vectors#intersect) - find the intersection of two curves
-* [sqDiff()](Vectors#sqDiff) - find the mean square difference between a curve and a set of points
+* [vectorFromRange( )](Vectors#vectorFromRange) - create a vector out of a range
+* [printVector( )](Vectors#printVector) - print a vector into a worksheet
+* [Y( )](Vectors#Y) - get the Y value for a given X value
+* [dYdX( )](Vectors#dYdX) - get the derivative value for a given X value
+* [intersect( )](Vectors#intersect) - find the intersection of two curves
+* [sqDiff( )](Vectors#sqDiff) - find the mean square difference between a curve and a set of points
